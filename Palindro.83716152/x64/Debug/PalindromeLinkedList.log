@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\husey\source\repos\PalindromeLinkedList\main.cpp(26,23): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  PalindromeLinkedList.vcxproj -> C:\Users\husey\source\repos\PalindromeLinkedList\x64\Debug\PalindromeLinkedList.exe
